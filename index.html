@@ -96,15 +96,16 @@
 <!-- Tabs -->
 <div class="container mx-auto  p-6 flex gap-4">
 
-    <button class="bg-blue-600 text-white px-4 py-1 rounded">
+    <button  id="tab-all"
+    onclick="switchTab('all')" class="bg-blue-600 text-white px-4 py-1 rounded">
         All
     </button>
 
-    <button class="text-gray-600">
+    <button id="tab-open" onclick="switchTab('open')" class="text-gray-600 px-4 py-1 rounded">
         Open
     </button>
 
-    <button class="text-gray-600">
+    <button id="tab-closed"   onclick="switchTab('closed')" class="text-gray-600 px-4 py-1 rounded">
         Closed
     </button>
 
@@ -113,7 +114,7 @@
 <!-- 50 issues part -->
         
 
-<div class="px-6 container mx-auto shadow-md  ">
+<div class="px-6 container mx-auto shadow-md ">
 
     <div class="flex justify-between items-center mb-6 ">
 
@@ -201,6 +202,12 @@
 
 
 </div>
+<!-- loading spinner -->
+ <div id="loadingSpinner" class="h-[60vh] flex hidden justify-center items-center">
+    <span class="loading loading-dots loading-xl"></span>
+
+ </div>
+
 </div>
     
 
